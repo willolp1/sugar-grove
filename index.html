@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17293b"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Sugar Grove · Match three</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="style.css">
+<script src="engine.js" defer></script><script src="game.js" defer></script>
+</head>
+<body>
+<main class="shell">
+<header><div class="brand"><span class="brand-mark">✦</span><div><div class="eyebrow">THE LITTLE CANDY GARDEN</div><h1>Sugar Grove</h1></div></div><button class="icon-btn" id="sound" aria-label="Toggle sound" aria-pressed="false">♪</button></header>
+<section class="level-card" aria-label="Level and score">
+<div class="level-top"><div><div class="eyebrow">CHAPTER <span id="chapter">01</span></div><h2 id="level-name">Morning Dew</h2></div><div class="moves"><span id="moves">24</span><small>MOVES</small></div></div>
+<div class="score-line"><span>Score <strong id="score">0</strong></span><span>Goal <strong id="goal">900</strong></span></div>
+<div class="track" role="progressbar" aria-label="Level score" aria-valuemin="0" aria-valuemax="900" aria-valuenow="0"><div id="fill"></div><span class="track-star">✦</span></div>
+</section>
+<div class="board-heading"><span><span class="dot"></span> LEVEL <b id="level">1</b></span><span id="status" role="status" aria-live="polite">Make a sweet match!</span></div>
+<section class="board-frame" aria-label="Match-three board"><div id="board" class="board" role="group" aria-label="Candy tiles"></div><div id="toast" class="toast" aria-hidden="true"></div></section>
+<div class="controls"><button id="hint" class="action"><span>✧</span> Hint</button><button id="restart" class="action"><span>↻</span> Restart</button><button id="help" class="action"><span>?</span> How to</button></div>
+<footer><span>AD-FREE · PLAY AT YOUR PACE</span><span>BEST <b id="best">0</b></span></footer>
+</main>
+<dialog id="modal"><div class="modal-art" id="modal-art">✦</div><div class="eyebrow" id="modal-kicker">SUGAR GROVE</div><h2 id="modal-title"></h2><p id="modal-body"></p><button class="primary" id="modal-primary"></button><button class="secondary" id="modal-secondary" hidden></button></dialog>
+</body></html>
